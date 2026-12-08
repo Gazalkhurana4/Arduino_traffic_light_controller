@@ -1,7 +1,8 @@
 # Arduino Traffic Light Controller
 
 ## Overview
-A simulated traffic light control system built on an Arduino Uno using embedded C. It automates standard Green → Yellow → Red signal transitions with timed delays.
+A simulated traffic light control system built on an Arduino Uno using embedded C. It automates standard Red → Yellow → Green
+signal transitions with timed delays.
 
 ## Components Used
 - 1x Arduino Uno R3
