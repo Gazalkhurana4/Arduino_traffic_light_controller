@@ -18,4 +18,4 @@ signal transitions with timed delays.
 - Configuring digital output pins using pinMode() and digitalWrite()
 - Calculating current-limiting resistor values (220 Ω) to protect LEDs from overcurrent
 - Implementing sequential timing logic in C using delay()
--
+
